@@ -1,0 +1,17 @@
+.logo{
+    margin-left: 250px;
+}
+
+#logout{
+    margin-left: 500px;
+}
+
+.card{
+    margin: 20px;
+}
+
+.row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
